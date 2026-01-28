@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!--© Vince Vagay-->
+  <!--This page took 5 Hours to code 3 Hours to add content-->
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beautiful Japan - Vince Vagay</title>
+  <link rel="stylesheet" href="mystyle.css" type="text/css">
+</head>
+
+<style>
+    .flexbox{ 
+    width: 41%; 
+    margin-left: 30%;
+    padding-right: 3%;
+    padding-left: 3%;
+    padding-top: 1.5%;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #bd1111; 
+    background: linear-gradient(288deg, #bd1111 60%, rgba(123,1,1,1) 75%);
+    margin-top: 20px;
+    text-align: center;
+    transition: margin-left 3.7s, width 4s;
+    }
+    /*Increase width and go left*/
+    .increase{
+    width: 80%;
+    margin-left: 10%;
+    padding: 0%;
+    }
+    /* Create two equal columns that floats next to each other */
+    .column {
+    float: left;
+    width: 33.33%;
+    padding-left: 1.8%;
+    }
+    .row:after {
+    content: "";
+    display: table;
+    clear: both;
+    }
+    ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none; 
+    }
+    li {
+    height: 15vw;
+    flex-grow: 1;
+    }
+    .columnFrame{
+    overflow: auto;
+    width: 30%;
+    height: 100%;
+    max-width: 33.33%;
+    margin-bottom: -4px;
+    flex-wrap: wrap;
+    word-wrap: break-word;
+    }
+    img {
+      width: 100%;
+    }
+    iframe{
+      zoom:1.4;z-index: 1; margin-left:-10px; margin-top:-10px; width: 101.1%; height: 15.61vw;
+    }
+    .transparent{
+      opacity: 0;
+      transition: opacity 1s;
+    }
+    .background{
+      background-color: #ffb7c5;
+      background-image: url(Images/JapanBack.png);
+      background-attachment: fixed;
+      background-position: 0px;
+    }
+    .nav{
+      background-image: linear-gradient(to bottom, #e12a2a, #7b0101);
+    }
+    footer{
+      background-image: linear-gradient(to bottom, #7b0101,#e12a2a);
+    }
+</style>
+<!--Header contains logo and title-->
+<header id="header" class="header" style="margin-top: -2%;">
+    <!--For title of page-->
+    <img class="non zLayer0" src="Images/JapanArch.png" alt="Header Image" style="max-width: 99%; padding-top: 2.6%; margin-left: 1%;">
+    <div class="wrapper" style="margin-top: -10px; margin-right: -8px; margin-left: -8px;">
+        <h1 style="margin-top: -14.5%">Beautiful <br> Japan</h1> 
+        <br style="padding-bottom: 15%;">
+    </div>
+</header>
+<!--Header ends here-->
+
+<!--Body starts here-->
+<body class="background">
+<!--Navigation starts here-->
+<!--Links to parts of website-->
+<div class="nav" id="nav" >
+    <div class="navdiv"style="text-align: center; font-size: 2vw; padding-top: 1vw; padding-bottom: 1vw;">
+      <a href="index.html" style="color: white; font-weight: bold; text-decoration: none;">Home |</a><a href="theme.html" style="color: white; font-weight: bold; text-decoration: none;">| Destinations |</a><a href="parallax.html" style="color: white; font-weight: bold; text-decoration: none;">| Landscape |</a><a href="video.html" style="color: white; font-weight: bold; text-decoration: none;">| Videos |</a><a href="gallery.html" style="color: white; font-weight: bold; text-decoration: none;">| Gallery |</a><a href="visit.html" style="color: white; font-weight: bold; text-decoration: none;">| Visit |</a><a href="vince.html" style="color: white; font-weight: bold; text-decoration: none;">| Vince |</a><a href="references.html" style="color: white; font-weight: bold; text-decoration: none;">| References</a> 
+    </div>
+    
+<!--Sidebar navigation, scrolls you to section on current page-->
+<div class="container" style="margin-top: 1%;">
+  <nav>
+      <ul>
+          <li class = "link"><a href="#Section1" style="color: white">Tokyo</a></li>
+          <li class = "link"><a href="#Section2" style="color: white">Kyoto</a></li>
+          <li class = "link"><a href="#Section3" style="color: white">Osaka</a></li>
+      </ul>
+  </nav>
+</div>
+</div>
+
+<script>
+  /*Js to make nav scroll with page*/
+  window.onscroll = function() {myFunction(), increase()};
+  
+  var nav = document.getElementById("nav");
+  var sticky = nav.offsetTop;
+
+  function myFunction() {
+    var element = document.getElementById("myDiv");
+    if (window.pageYOffset > sticky) {
+      nav.classList.add("sticky");
+    } else {
+      nav.classList.remove("sticky");
+    }
+  } 
+
+  /*On scroll*/
+  /*Js also to make content window grow in size*/
+  /*Js changes colour of background*/
+  function increase() {
+    var element = document.getElementById("myDiv");
+    flexbox.classList.remove("transparent")
+    flexbox.classList.add("increase");
+    element.style.backgroundColor = "white";
+    Pole.classList.add("transparent");
+}
+</script>
+<!--Navigation ends here-->
+
+<!--Start of flexboxes to divide webpage-->
+
+<h2 style="color: white; text-shadow: 2px 2px rgba(0, 0, 0, 0.575);"><br>I want to visit</h2>
+<div>
+  <img id="Pole"src="Images/JapanPole.png" style="width:99%; padding-left: 1%; margin-top: -15%;">
+</div>
+<div>
+  <img class="sticky"id="Leaves"src="Images/Fall.gif" style="width:99%; padding-left: 1%; margin-top: -15%; z-index: -1;">
+</div>
+<!--Each section follows the same uniformity: image on left, heading on right, text on Right below heading-->
+<div class="flexbox transparent" id="flexbox" style="margin-top: -54%;">
+  <!--Header is centred with a large font size-->
+  <div id="myDiv" style="font-size:1.5vw;text-align:left;background-color: #ffb7c5;">
+    <h2>Japan<br></h2>
+    <br><br><br><br id="Section1"><br>
+    <h2>Tokyo</h2>
+    <div class="row">
+      <div class="column columnFrame" style="max-width: 30%;">
+        <ul>
+          <h3>Akihabara</h3>
+            <p>Is the district located in central Tokyo for electronic and otaku goods. They offer many electronics ranging from the newest computers, cameras, televisions, mobile phones, electronics parts and home appliances to second-hand goods.</p>
+        </ul>
+        <ul>
+          <a href="https://www.gettyimages.co.nz/detail/photo/chrome-plated-dump-truck-in-akihabara-traffic-royalty-free-image/477862608">
+            <img src="https://media.gettyimages.com/photos/chrome-plated-dump-truck-in-akihabara-traffic-picture-id477862608?k=20&m=477862608&s=612x612&w=0&h=a5uBUvabrUKtj24oNt6T-1fxl32OniD8ESHXMAnHA4c=">
+          </a>
+        </ul>
+      </div>
+      <div class="column columnFrame" style="max-width: 30%;">
+        <ul>
+          <a href="https://www.gettyimages.co.nz/detail/photo/cherry-blossoms-in-the-evening-in-naka-meguro-royalty-free-image/96322210">
+          <img src="https://media.gettyimages.com/photos/cherry-blossoms-in-the-evening-in-nakameguro-picture-id96322210?k=20&m=96322210&s=612x612&w=0&h=5qyfh1FbNCkOT5LAl7JHaEXVe4l64reRiTiabn_30Zc=">
+          </a>
+      </ul>
+        <ul>
+          
+            <h3>Meguro River</h3>
+            <p>A stream that runs through Tokyo, during the spring season you will see Cherry Blossom trees and at night it is illuminated.</p>
+        </ul>
+      </div>
+      <div class="column columnFrame" style="max-width: 30%;">
+        <ul>
+          <h3>Senso-ji Temple, Asakusa</h3>
+            <p>Senso-ji Temple is one of Tokyo's oldest Buddhist temples. When you enter you are greeted by the Kaminarimon (or Thunder Gate). As you walk in you'll see a huge paper lantern painted in red in black.</p>
+        </ul>
+        <ul>
+          <a href="https://www.gettyimages.co.nz/detail/photo/tokyo-senso-ji-temple-pagoda-akasuka-japan-royalty-free-image/1176557010">
+          <img src="https://media.gettyimages.com/photos/tokyo-sensoji-temple-pagoda-akasuka-japan-picture-id1176557010?k=20&m=1176557010&s=612x612&w=0&h=AwudRXKSQq6dwFwBwj6f45swZECqDyeUhn5SRwraMfA=">
+          </a></ul>
+      </div>
+    </div>
+    <br id="Section2">
+    <h2>Kyoto</h2>
+    <div class="row">
+      <div class="column columnFrame" style="max-width: 30%;">
+        <ul>
+          <h3>Fushimi Inari-taisha Shrine</h3>
+            <p>Located in southern Kyoto, famous for its thousands of vermilion torii gates leading into the wooded forest of the sacred Mount Inari. The visually stunning array of torii gates makes for an excellent place for picture taking.</p>
+        </ul>
+        <ul>
+          <a href="https://www.gettyimages.co.nz/detail/photo/torii-gates-at-fushimi-inari-shrine-kyoto-japan-royalty-free-image/128137157">
+            <img src="https://media.gettyimages.com/photos/torii-gates-at-fushimi-inari-shrine-kyoto-japan-picture-id128137157?k=20&m=128137157&s=612x612&w=0&h=R2FwcKdyCpsMucd4JN6NiN5n4DgOuQhfqDfO9H3miog=">
+          </a>
+        </ul>
+      </div>
+      <div class="column columnFrame" style="max-width: 30%;">
+        <ul>
+          <a href="https://www.gettyimages.co.nz/detail/news-photo/nijo-castle-gate-nijo-castle-or-nijo-jo-was-built-as-news-photo/950552828">
+          <img src="https://media.gettyimages.com/photos/nijo-castle-gate-nijo-castle-or-nijojo-was-built-as-theresidence-picture-id950552828?k=20&m=950552828&s=612x612&w=0&h=_a_ZeO9LiDBklHN5EnYHVMg9cL0vdFiT8zRU_anqzbM=">
+          </a>
+      </ul>
+        <ul>
+            <h3>Nijo Castle</h3>
+            <p>Built in 1603, used as an imperial palace until it was donated to the city and opened to the public. The castle is divided into three areas: the Honmaru(main circle of defense), the Ninomaru (secondary circle of defense) and some gardens that encircle the Honmaru and Ninomaru.</p>
+        </ul>
+      </div>
+      <div class="column columnFrame" style="max-width: 30%;">
+        <ul>
+          <h3>Arashiyama</h3>
+            <p>Arashiyama, meaning “storm mountains,” is a small town on the Oi River. Filled with temples and shrines, famous for its Bamboo Grove. One of the best sights in Kyoto as you look up at the tall stalks of bamboo, it's other-worldly.</p>
+        </ul>
+        <br>
+        <ul>
+          <a href="https://www.gettyimages.co.nz/detail/photo/bamboo-forest-in-kyoto-japan-royalty-free-image/538786406">
+          <img src="https://media.gettyimages.com/photos/bamboo-forest-in-kyoto-japan-picture-id538786406?k=20&m=538786406&s=612x612&w=0&h=-hGukKzETtRt_WexmMyySRith_PDlfQDgk1D7wntn3U=">
+          </a></ul>
+      </div>
+    </div>
+    <br id="Section3">
+    <h2>Osaka</h2>
+    <div class="row">
+      <div class="column columnFrame" style="max-width: 30%;">
+        <ul>
+          <h3>Universal Studios Japan</h3>
+            <p>Located in Osaka's Bay area, ranking as the 4th and 5th most visited amusement parks in the world. Opened on the 31st of March 2001, millions of people have visited since. The area is fifty four hectares large, with many attractions based on famous pop culture references.</p>
+        </ul>
+        <ul>
+          <a href="https://www.gettyimages.co.nz/detail/news-photo/general-view-of-the-super-nintendo-world-new-attraction-news-photo/1307668414">
+            <img src="https://media.gettyimages.com/photos/general-view-of-the-super-nintendo-world-new-attraction-area-at-the-picture-id1307668414?k=20&m=1307668414&s=612x612&w=0&h=-U0hqGn7ZaMAp-9gzFMoatLyCKuN8TYRBvhUZYLTvtg=">
+          </a>
+        </ul>
+      </div>
+      <div class="column columnFrame" style="max-width: 30%;">
+        <ul>
+          <a href="https://www.gettyimages.co.nz/detail/photo/ebisu-bridge-royalty-free-image/985550020">
+          <img src="https://media.gettyimages.com/photos/ebisu-bridge-picture-id985550020?k=20&m=985550020&s=612x612&w=0&h=wiZryX1OLkyy3azjUQXXFqlsYTIA4CpvFkFHvLIFr3w=">
+          </a></ul>
+        <ul>
+          <h3>Minami (Namba)</h3>
+            <p>Minami meaning South, due to its location being south of Osaka is a bustling place offering a myriad of dining and shopping places. The city's most famous entertainment district, accessible through multiple subway lines and a highway bus terminal.</p>
+        </ul>
+      </div>
+      <div class="column columnFrame" style="max-width: 30%;">
+        <ul>
+            <h3>Osaka Castle Park</h3>
+            <p>Also known as Osaka-jo koen in Japanese, is a large 2 square km park in the city center. Containing the famous Osaka Castle, several gardens and flora. Inside the castle you will find a museum and you can view important historical events.</p>
+            <br>
+        </ul>
+        <ul>
+          <a href="https://www.gettyimages.co.nz/detail/photo/osaka-castle-japan-royalty-free-image/171251144">
+          <img src="https://media.gettyimages.com/photos/osaka-castle-japan-picture-id171251144?k=20&m=171251144&s=612x612&w=0&h=tc6NXxnyjDuTj7E_i1jM571rO1aORtVrwy2aR-hhD_E=">
+          </a>
+      </ul>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+<!--Body ends here-->
+<!--Link to scroll you back to top of page-->
+<div style="text-align: center;">
+<a style="background-color: #bd1111; color:#ffffff; text-shadow: 1px 1px rgb(0, 0, 0);" href="#header">Back to top</a>
+<br><br><br>
+<!--Footer that travels with you at the bottom of page-->
+<footer style="background-color: #bd1111;">
+<!--Copyrighted by me-->
+<span style="float: right; margin-right:25px;">© Vince Vagay | 2022</span>
+</footer>
+
+</html>

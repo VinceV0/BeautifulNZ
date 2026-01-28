@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!--© Vince Vagay-->
+  <!--This page took 1 Hour to code-->
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beautiful NZ - Vince Vagay</title>
+  <link rel="stylesheet" href="mystyle.css" type="text/css">
+</head>
+<style>
+  /* Slideshow container */
+  .slideshow-container {
+    max-width: 1000px;
+    position: relative;
+    margin: auto;
+  }
+  
+  /* Next & previous buttons */
+  .prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+  }
+  /* Position the "next button" to the right */
+  .next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+  }
+  /* On hover, add a black background color with a little bit see-through */
+  .prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+  }
+  .row:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+  /* Six columns side by side */
+  .column {
+    float: left;
+    width: 16.66%;
+  }
+  /* Add a transparency effect for thumbnail images */
+  .thumbnail {
+    opacity: 0.6;
+  }
+  .active,
+  .thumbnail:hover {
+    opacity: 1;
+  }
+  </style>
+<!--Header contains logo and title-->
+<iframe src="background.html"></iframe>
+<header id="header" class="header">
+    <!--For title of page-->
+    <div class="flexbox wrapper" style="margin-top: -10px; margin-right: -8px; margin-left: -8px;">
+      <h1 style="margin-top: -10%;">Beautiful <br> New Zealand</h1> 
+    </div>
+    <div class="zLayer99">
+        <img  class="non"src="Images/HeaderLogo.png" alt="HeaderLogo" style="width: 20%; margin-left: -10px; margin-top:-100%"/>
+    </div>
+</header>
+<!--Header ends here-->
+<!--Body starts here-->
+<body>
+</div> 
+<!--Navigation starts here-->
+<!--Links to parts of website-->
+<div class="nav" id="nav">
+    <div style="text-align: center; font-size: 2vw; padding-top: 0.2vw; padding-bottom: 0.5vw;">
+      <a class = "nav" href="index.html" style="color: white;">Home |</a> 
+      <a class = "nav" href="theme.html" style="color: white;">| Destinations |</a> 
+      <a class = "nav" href="parallax.html" style="color: white;">| Landscape |</a> 
+      <a class = "nav" href="video.html" style="color: white;">| Videos |</a> 
+      <a class = "nav" href="gallery.html" style="color: white;">| Gallery |</a> 
+      <a class = "nav" href="visit.html" style="color: white;">| Visit |</a> 
+      <a class = "nav" href="vince.html" style="color: white;">| Vince |</a> 
+      <a class = "nav" href="references.html" style="color: white;">| References</a> 
+    </div>
+</div>
+<!--Js to make nav scroll with page-->
+<script>
+  window.onscroll = function() {myFunction()};
+  window.onload = function() {showSlides()};
+  var nav = document.getElementById("nav");
+  var sticky = nav.offsetTop;
+  
+  function myFunction() {
+    if (window.pageYOffset > sticky) {
+      nav.classList.add("sticky");
+    } else {
+      nav.classList.remove("sticky");
+    }
+  }
+  /*Slideshow Js*/
+  let slideIndex = 1;
+  showSlides(slideIndex);
+
+  function plusSlides(n) {
+  showSlides(slideIndex += n);
+  }
+
+  function currentSlide(n) {
+  showSlides(slideIndex = n);
+  }
+
+  function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+  slides[i].style.display = "none";  
+  }
+  slides[slideIndex-1].style.display = "block";
+  }
+</script>
+<!--Navigation ends here-->
+
+<!--Start of flexboxes to divide webpage-->
+
+<!--Each section follows the same uniformity: image on left, heading on right, text on Right below heading-->
+<div class="flexbox" id="Slideshow">
+  <!--Header is centred with a large font size-->
+  <div style="font-size:1.5vw;text-align:left;">
+    <div class="slideshow-container" style="text-align: left; margin-left: 0.5px; margin-top: 10px;">
+        <div class="mySlides">
+            <img src="https://images.unsplash.com/photo-1465056836041-7f43ac27dcb5?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=871&q=80" style="height: 48vw">
+        </div>
+        <div class="mySlides">
+            <img src="https://images.unsplash.com/photo-1507699622108-4be3abd695ad?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=871&q=80" style="height: 48vw">
+        </div>
+        <div class="mySlides">
+            <img src="https://images.unsplash.com/photo-1512144915806-39e29c5565a9?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=876&q=80" style="height: 48vw">
+        </div>
+        <div class="mySlides">
+            <img src="https://images.unsplash.com/flagged/photo-1552035791-b3cc1632e933?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=869&q=80" style="height: 48vw">
+        </div>
+        <div class="mySlides">
+            <img src="https://images.unsplash.com/photo-1531804226530-70f8004aa44e?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=869&q=80" style="height: 48vw">
+        </div>
+        <div class="mySlides">
+            <img src="https://images.unsplash.com/photo-1612038032672-b94a10ce7ebd?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" style="height: 48vw">
+        </div>
+    <a class="prev" onclick="plusSlides(-1)"><</a>
+    <a class="next" onclick="plusSlides(1)"  style="text-align:right; margin-right: -105px;">></a>
+    </div>
+    <br>
+    <div class="row" style="padding-left: 1.8%;">
+    <div class="column" style="padding-top: 2.2%; object-fit: cover;">
+        <a href="#Slideshow">
+        <img class="thumbnail" src="https://images.unsplash.com/photo-1465056836041-7f43ac27dcb5?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=871&q=80" style="width:90%;" onclick="currentSlide(1)">
+        </a>
+    </div>
+    <div class="column" style="padding-top: 2.2%">
+        <a href="#Slideshow">
+        <img class="thumbnail" src="https://images.unsplash.com/photo-1507699622108-4be3abd695ad?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=871&q=80" style="width:90%" onclick="currentSlide(2)">
+        </a>
+    </div>
+    <div class="column" style="padding-top: 2.2%;">
+        <a href="#Slideshow">
+        <img class="thumbnail" src="https://images.unsplash.com/photo-1512144915806-39e29c5565a9?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=876&q=80" style="width:90%" onclick="currentSlide(3)">
+        </a>
+    </div>
+    <div class="column" style="padding-top: 2.2%;">
+        <a href="#Slideshow">
+        <img class="thumbnail" src="https://images.unsplash.com/flagged/photo-1552035791-b3cc1632e933?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=869&q=80" style="width:90%" onclick="currentSlide(4)">
+        </a>
+    </div>
+    <div class="column" style="padding-top: 2.2%;">
+        <a href="#Slideshow">
+        <img class="thumbnail" src="https://images.unsplash.com/photo-1531804226530-70f8004aa44e?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=869&q=80" style="width:90%" onclick="currentSlide(5)">
+        </a>
+    </div>
+    <div class="column" style="padding-top: 2%;">
+        <a href="#Slideshow">
+        <img class="thumbnail" src="https://images.unsplash.com/photo-1612038032672-b94a10ce7ebd?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" style="width:90%" onclick="currentSlide(6)">
+        </a>
+    </div>
+    <br><br><br><br><br><br><br>
+  </div>
+</div>
+</div>
+</body>
+<!--Body ends here-->
+<!--Link to scroll you back to top of page-->
+<div style="text-align: center;">
+<a style="color:#000000;" href="#header">Back to top</a>
+<br><br><br>
+<!--Footer that travels with you at the bottom of page-->
+<footer>
+<!--Copyrighted by me-->
+<span style="float: right; margin-right:25px;">© Vince Vagay | 2022</span>
+</footer>
+
+</html>

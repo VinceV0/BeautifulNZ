@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <!--© Vince Vagay-->
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beautiful NZ - Vince Vagay</title>
+  <link rel="stylesheet" href="mystyle.css" type="text/css">
+</head>
+<style>
+    body{
+        background-image: url();
+    }
+</style>
+<!--Header contains logo and title-->
+<iframe src="background.html"></iframe>
+<header id="header" class="header">
+    <!--For title of page-->
+    <div class="flexbox wrapper" style="margin-top: -10px; margin-right: -8px; margin-left: -8px;">
+      <h1 style="margin-top: -10%;">Beautiful <br> New Zealand</h1> 
+    </div>
+    <div class="zLayer99">
+        <img  class="non"src="Images/HeaderLogo.png" alt="HeaderLogo" style="width: 20%; margin-left: -10px; margin-top:-100%"/>
+    </div>
+</header>
+<!--Header ends here-->
+<!--Body starts here-->
+<body>
+</div> 
+<!--Navigation starts here-->
+<!--Links to parts of website-->
+<div class="nav" id="nav">
+    <div style="text-align: center; font-size: 2vw; padding-top: 0.2vw; padding-bottom: 0.5vw;">
+      <a class = "nav" href="index.html" style="color: white;">Home |</a> 
+      <a class = "nav" href="theme.html" style="color: white;">| Destinations |</a> 
+      <a class = "nav" href="parallax.html" style="color: white;">| Landscape |</a> 
+      <a class = "nav" href="video.html" style="color: white;">| Videos |</a> 
+      <a class = "nav" href="gallery.html" style="color: white;">| Gallery |</a> 
+      <a class = "nav" href="visit.html" style="color: white;">| Visit |</a> 
+      <a class = "nav" href="vince.html" style="color: white;">| Vince |</a> 
+      <a class = "nav" href="references.html" style="color: white;">| References</a> 
+    </div>
+</div>
+<!--Js to make nav scroll with page-->
+<script>
+  window.onscroll = function() {myFunction()};
+  
+  var nav = document.getElementById("nav");
+  var sticky = nav.offsetTop;
+  
+  function myFunction() {
+    if (window.pageYOffset > sticky) {
+      nav.classList.add("sticky");
+    } else {
+      nav.classList.remove("sticky");
+    }
+  }
+</script>
+
+<!--Navigation ends here-->
+
+<!--Start of flexboxes to divide webpage-->
+
+<!--Each section follows the same uniformity: image on left, heading on right, text on Right below heading-->
+<div class="flexbox">
+  <!--Header is centred with a large font size-->
+  <div style="font-size:1.5vw;text-align:left;">
+    <br>
+    <h3 style="text-align: center">COMP.4206 | Vince Vagay 2022</h3>
+    <h2>References</h2>
+    <iframe style="margin-left:0%; padding-right: 5%; width: 95%; height: 400vw"src="https://docs.google.com/document/d/e/2PACX-1vTWiAtdsROwJa-HzDzx-qT4bCZF2iDjPdpbWjqB1N8Jq_lIgP9VbN_RKKse17GSo2Oy455Ka_DNr4bY/pub?embedded=true" frameborder="0" style="overflow:hidden;overflow-x:hidden;overflow-y:hidden;width:832px;position:absolute;top:-92px;left:-150px;right:0px;bottom:0px;z-index:0;"></iframe>
+  </div>
+</div>
+</body>
+<!--Body ends here-->
+<!--Link to scroll you back to top of page-->
+<div style="text-align: center;">
+<a style="color:#000000;" href="#header">Back to top</a>
+<br><br><br>
+<!--Footer that travels with you at the bottom of page-->
+<footer>
+<!--Copyrighted by me-->
+<span style="float: right; margin-right:25px;">© Vince Vagay | 2022</span>
+</footer>
+
+</html>
